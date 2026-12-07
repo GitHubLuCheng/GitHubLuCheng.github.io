@@ -30,8 +30,6 @@ author_profile: true
   Xiaofan Zhou, Huy Nguyen, Bo Yu, Chenxi Liu, <u>Lu Cheng</u>                                                          
 * Revisiting NLI: Towards Cost-Effective and Human-Aligned Metrics for Evaluating LLMs in Question Answering [[pdf]](https://arxiv.org/pdf/2511.07659)                                    
   Sai Shridhar Balamurali, <u>Lu Cheng</u>             
-* A Lightweight Large Language Model-Based Multi-Agent System for 2D Frame Structural Analysis [[pdf]](https://arxiv.org/pdf/2510.05414)                                                   
-  Ziheng Geng\*, Jiachen Liu\*, Ran Cao, <u>Lu Cheng</u>, Haifeng Wang, Minghui Cheng                 
 * What Shapes a Creative Machine Mind? Comprehensively Benchmarking Creativity in Foundation Models [[pdf]](https://arxiv.org/pdf/2510.04009)                                 
   Zicong He\*, Boxuan Zhang\*, Weihao Liu\*, Ruixiang Tang, <u>Lu Cheng</u>                                     
 * SOM-1k: A thousand-problem benchmark dataset for strength of materials [[pdf]](https://arxiv.org/pdf/2509.21079)                                 
@@ -51,6 +49,8 @@ World Scientific. Featured in [E-Book Collection on AI and Internet of Things 2.
 </div>
 
 ### Accepted Papers
+* Automated Plane Frame Structural Analysis via Multi-Agent Large Language Models [[pdf]](https://arxiv.org/pdf/2510.05414)                       
+  Ziheng Geng\*, Jiachen Liu\*, Ran Cao, Lu Cheng, Haifeng Wang, Minghui Cheng.  Journal of Infrastructure Preservation and Resilience. 2027.   
 * Geospatial and Temporal Patterns of Opioid Prescribing in California Before and After COVID-19: Insights from a 2017–2022 Analysis and Interactive Dashboard [[pdf]](https://sciety.org/articles/activity/10.21203/rs.3.rs-5456704/v2)                                 
   Yun Wang, Zhouzhou Chu, Jing Ma, Ryan Stofer, Lu Cheng, Zhen Cong. Scientific Reports'27
 * REHEARSE: Experiential Rehearsal for Verbal Confidence Calibration in Large Language Models [[pdf]](https://arxiv.org/pdf/2508.14390)                          
