@@ -21,9 +21,7 @@ author_profile: true
 * What Should the Reflector See? An Empirical Study of Evidence in Reflective Prompt Optimization [[pdf]](https://arxiv.org/pdf/2609.32452)                                 
   Xiaofan Zhou, Lu Cheng 
 * ConfDock: Atom-specific Uncertainty Quantification for Molecular Docking via Conformal Prediction [[pdf]](https://www.biorxiv.org/content/10.64898/2026.06.29.735353v1)                                             
-  Haochang Hao, Nour Elhendawy, Yihang Wang\*, Lu Cheng\*
-* Verifiable Rewards Beyond Math and Code: Lightweight Corpus-Grounded Process Supervision for Factual Question Answering [[pdf]](https://arxiv.org/pdf/2605.29648)                             
-  Shicheng Fan\*, Haochang Hao\*, Dehai Min\*, Weihao Liu, Philip S. Yu, Lu Cheng        
+  Haochang Hao, Nour Elhendawy, Yihang Wang\*, Lu Cheng\*       
 * Stop When Reasoning Converges: Semantic-Preserving Early Exit for Reasoning Models [[pdf]](https://arxiv.org/pdf/2605.17672)                                  
   Dehai Min\*, Giovanni Vaccarino\*, Huiyi Chen, Yongliang Wu, Gal Yona, Lu Cheng     
 * Adaptive Stopping for Multi-Turn LLM Reasoning [[pdf]](https://arxiv.org/pdf/2604.01413)                               
@@ -49,6 +47,8 @@ World Scientific. Featured in [E-Book Collection on AI and Internet of Things 2.
 </div>
 
 ### Accepted Papers
+* Verifiable Rewards Beyond Math and Code: Lightweight Corpus-Grounded Process Supervision for Factual Question Answering [[pdf]](https://arxiv.org/pdf/2605.29648)                             
+  Shicheng Fan\*, Haochang Hao\*, Dehai Min\*, Weihao Liu, Philip S. Yu, Lu Cheng. ICLR'27 
 * Automated Plane Frame Structural Analysis via Multi-Agent Large Language Models [[pdf]](https://arxiv.org/pdf/2510.05414)                       
   Ziheng Geng\*, Jiachen Liu\*, Ran Cao, Lu Cheng, Haifeng Wang, Minghui Cheng.  Journal of Infrastructure Preservation and Resilience. 2027.   
 * Geospatial and Temporal Patterns of Opioid Prescribing in California Before and After COVID-19: Insights from a 2017–2022 Analysis and Interactive Dashboard [[pdf]](https://sciety.org/articles/activity/10.21203/rs.3.rs-5456704/v2)                                 
