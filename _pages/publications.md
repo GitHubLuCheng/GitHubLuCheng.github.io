@@ -12,6 +12,10 @@ author_profile: true
 {% include base_path %}
 
 ### New Preprints
+* The Geometry of Action-Induced Change in World Models [[Project Website]](https://yupuyao.github.io/l2wm.github.io/)                             
+  Yupu Yao, Lu Cheng           
+* Explore More, Validate Less: Efficient Reflective Prompt Optimization [[pdf]](https://arxiv.org/pdf/2610.27367)                               
+  Xiaofan Zhou, Lu Cheng
 * Dependence-Aware Conformal Prediction for 3D Uncertainty Quantification in Molecular Docking [[pdf]](https://www.biorxiv.org/content/10.64898/2026.11.20.768203v1)                                              
   Guanyu Lyu, Haochang Hao, Yihang Wang\*, Lu Cheng\*
 * ATLAS: Aligned Transport of Latent Structure for Reliable World Model Planning [[pdf]](https://arxiv.org/pdf/2609.36333)                                  
